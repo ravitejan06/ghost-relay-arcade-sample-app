@@ -96,7 +96,7 @@ pipeline:
                   spec:
                     shell: Sh
                     envVariables:
-                      DOCKERHUB_TOKEN: <+secrets.getValue("docker-access")>
+                      DOCKERHUB_TOKEN: <+secrets.getValue("Harness-access")>
                     command: |-
                       set -eu
                       export DOCKER_CONFIG=$(mktemp -d)
